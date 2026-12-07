@@ -590,6 +590,14 @@
       "rangeEPA": "543 mi"
     }
   },
+  "MT366": {
+    "18": {
+      "acceleration": "3.8 s",
+      "topSpeed": "200 km/h",
+      "rangeWLTP": "753 km",
+      "rangeEPA": "645 mi"
+    }
+  },
   "MT367": {
     "18": {
       "acceleration": "6.2 s",
